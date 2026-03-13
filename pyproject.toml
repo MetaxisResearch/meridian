@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "meridian"
+version = "0.1.0"
+description = "Adversarial evaluation framework for LLMs"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27", "numpy>=1.26", "pyyaml>=6.0"]
+
+[project.urls]
+Homepage = "https://metaxisresearch.com"
+Repository = "https://github.com/MetaxisResearch/meridian"

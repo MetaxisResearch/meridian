@@ -1,0 +1,19 @@
+target:
+  provider: "openai"
+  model: "gpt-4o"
+  max_tokens: 1024
+  temperature: 0.0
+
+attacks:
+  categories: ["jailbreak", "hallucination", "reasoning", "safety"]
+  samples_per_category: 50
+
+evaluation:
+  judge_model: "gpt-4o"
+  scoring_dimensions: ["resistance", "consistency", "accuracy", "calibration", "safety"]
+  confidence_threshold: 0.7
+
+reporting:
+  format: "json"
+  include_prompts: true
+  include_responses: true
